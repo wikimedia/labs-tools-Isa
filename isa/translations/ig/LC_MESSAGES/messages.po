@@ -12,6 +12,7 @@
 # Author: Ogechi02
 # Author: Sayvhior
 # Author: Senator Choko
+# Author: Specialyvonne
 # Author: Tochiprecious
 # --
 # Translation for the ISA project
@@ -20,7 +21,7 @@
 msgid ""
 msgstr ""
 ""
-"PO-Revision-Date: 2026-10-15 12:06:06+0000\n"
+"PO-Revision-Date: 2026-11-16 12:07:10+0000\n"
 "X-POT-Import-Date: 2025-01-16 20:31:23+0000\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -34,7 +35,7 @@ msgstr ""
 #: campaigns/routes.py:38 templates/campaign/campaigns.html:6
 #: templates/main/layout.html:39
 msgid "Campaigns"
-msgstr "Mkposa"
+msgstr "Mgbasa Ozi"
 
 #: campaigns/routes.py:56 campaigns/routes.py:144
 #, python-format
@@ -44,7 +45,7 @@ msgstr "Mgbasa ozi na id %(id)s adịghị adị"
 #: campaigns/routes.py:113 campaigns/routes.py:169
 #, python-format
 msgid "Campaign - %(campaign_name)s"
-msgstr "Mkpọsa - %(campaign_name)s"
+msgstr "Mgbasa Ozi - %(campaign_name)s"
 
 #: campaigns/routes.py:193
 msgid "You need to Login to create a campaign"
@@ -53,12 +54,12 @@ msgstr "Ịkwesịrị ịbanye ka ịmepụta mkpọsa"
 #: campaigns/routes.py:223
 #, python-format
 msgid "Sorry, %(campaign_name)s could not be created"
-msgstr "Ndo %(campaign_name)s enweghị ike ịmepụta"
+msgstr "Ndo, %(campaign_name)s enweghị ike ịmepụta"
 
 #: campaigns/routes.py:231
 #, python-format
 msgid "%(campaign_name)s campaign created!"
-msgstr "%(campaign_name)s emebere mkpọsa!"
+msgstr "%(campaign_name)s emebere Mgbasa Ozi!"
 
 #: campaigns/routes.py:234
 msgid "Create a campaign"
@@ -71,7 +72,7 @@ msgstr "%(campaign_name)s - Nye aka"
 
 #: campaigns/routes.py:273
 msgid "You need to log in to update a campaign"
-msgstr "Ịkwesịrị ịbanye ka ịmepụta mkpọsa"
+msgstr "Ị ga abanye na akaụntụ gị iji malite mgbasa ozi"
 
 #: campaigns/routes.py:299
 msgid "Campaign update failed. Please try later!"
@@ -98,7 +99,7 @@ msgstr "%(campaign_name)s - Mmelite"
 
 #: campaigns/routes.py:375
 msgid "You need to login to participate"
-msgstr "Ịkwesịrị ịbanye iji sonye"
+msgstr "Ịkwesịrị ịbanye na akaụntụ gị ka inwee ike isonye"
 
 #: templates/campaign/campaign-form.html:6
 msgid "Update Campaign Details"
@@ -119,7 +120,7 @@ msgstr "Dejupụta fọm dị n'okpuru ka ịmepụta mkpọsa gị"
 
 #: templates/campaign/campaign-form.html:19
 msgid "Fields marked with * are mandatory"
-msgstr "Ala akara * bụ iwu"
+msgstr "Ebe ndị e ji akara Akara kpakpando * kaa bu ebe ndi aga ederịrị ozi"
 
 #: templates/campaign/campaign-form.html:29
 msgid "Campaign Name"
@@ -139,12 +140,12 @@ msgstr "Nkọwa dị mkpirikpi nke mkpọsa ( mkpụrụedemede 144)"
 
 #: templates/campaign/campaign-form.html:60
 msgid "What are users going to be working on"
-msgstr "Kedu ihe ndị ọrụ ga-arụ ọrụ"
+msgstr "Kedu ihe ndị ọrụ ga-arụ ọrụ na ya"
 
 #: templates/campaign/campaign-form.html:68
 #: templates/campaign/campaigns.html:25
 msgid "Start Date"
-msgstr "Ụbọchị Mmalite"
+msgstr "Ụbọchị mmalite"
 
 #: templates/campaign/campaign-form.html:80
 msgid "Set campaign start date"
@@ -169,7 +170,7 @@ msgstr "Mgbe emebere ya nke ọma, nhọrọ a na-enye ndị sonyere aka ịhọ
 
 #: templates/campaign/campaign-form.html:112
 msgid " You can select multiple categories of the correct type."
-msgstr "Ị nwere ike họrọ ọtụtụ edemede nke ụdị ziri ezi."
+msgstr "Ị nwere ike ị họrọ ọtụtụ edemede nke ụdị ziri ezi."
 
 #: templates/campaign/campaign-form.html:112
 msgid "Depth must be set to 0 for all categories in a Wiki Loves campaign."
@@ -197,7 +198,7 @@ msgstr "Ọ bụrụ na ịchọrọ otu na ngalaba ya niile jiri nhọrọ 'Omi
 
 #: templates/campaign/campaign-form.html:151
 msgid "Choose categories to use in the campaign"
-msgstr "Họrọ otu ị ga-eji na mkpọsa ahụ"
+msgstr "Họrọ uzọ otu ị ga-eji na mkpọsa ahụ"
 
 #: templates/campaign/campaign-form.html:155
 msgid "Name"
@@ -279,7 +280,7 @@ msgstr "A naghị atụ aro foto eserese ma ọ bụ square."
 
 #: templates/campaign/campaign-form.html:228
 msgid "Enter the FILE NAME only of a image from commons to display on the Campaign home page."
-msgstr "Tinye aha FILE naanị nke onyonyo sitere na ọha mmadụ iji gosipụta na ibe ụlọ mkpọsa."
+msgstr "Tinye AHA FILE naanị nke onyonyo sitere na ọha mmadụ iji gosipụta na ibe ụlọ mkpọsa."
 
 #: templates/campaign/campaign-form.html:234
 msgid "Long description of Campaign (full about info)"
@@ -291,7 +292,7 @@ msgstr "Gịnị kpatara o ji dị mkpa ka ndị ọrụ tinye aka na mkpọsa a
 
 #: templates/campaign/campaign-form.html:252
 msgid "Publish Campaign"
-msgstr "Mgbasa ozi"
+msgstr "Bipụta Mgbasa"
 
 #: templates/campaign/campaign-form.html:262
 msgid "You must select at least one category for your campaign."
@@ -327,7 +328,7 @@ msgstr "Malite"
 
 #: templates/campaign/campaign.html:33
 msgid "Campaign progress so far"
-msgstr "Ọganihu mkpọsa ruo ugbu a"
+msgstr "Ọganihu Mkpọsa ruo ugbu a"
 
 #: templates/campaign/campaign.html:36
 #: templates/campaign/campaign_stats.html:19
@@ -367,7 +368,7 @@ msgstr "Onye ntinye aka"
 #: templates/campaign/campaign.html:65
 #: templates/campaign/campaign_stats.html:62
 msgid "No partcipants has contributed to this campaign"
-msgstr "Ọ dịghị onye sonyere na mkpọsa a"
+msgstr "Ọ dịghị onye sonyere nyere aka na mkpọsa a"
 
 #: templates/campaign/campaign.html:74
 msgid "Most improved countries"
@@ -540,7 +541,7 @@ msgstr "Iji gosi ihe ndị a ma ama na onyinyo ahụ, pịa akara ọkọlọt�
 
 #: templates/campaign/campaign_entry.html:105
 msgid "Writing Captions"
-msgstr "Na-ede isiokwu"
+msgstr "Ide nkọwa"
 
 #: templates/campaign/campaign_entry.html:105
 msgid "Include any culturally specific, scientific or technical information that you can identify (e.g. the Ethiopian Coffee Ceremony or bunna maflat) to make the information richer."
@@ -592,7 +593,7 @@ msgstr "Ihe ịga nke ọma! Ihe ndị egosiri echekwara na Wikimedia Commons"
 
 #: templates/campaign/campaign_entry.html:141
 msgid "Oops! Something went wrong, your edits have not been saved to Wikimedia Commons"
-msgstr "Ee! Ọ nwere ihe naezighi ezi, echekwara ndezi gị na Wikimedia Commons"
+msgstr "Chei! Nsogbu dapụtara, Echekwaghị ndezi gị na Wikimedia Commons"
 
 #: templates/campaign/campaign_entry.html:142
 msgid "Are you sure you want to navigate to another image? You have unsaved changes which will be lost."
@@ -628,7 +629,7 @@ msgstr "Oops! O nwere ike a gaghị ewepụ atụmatụ"
 
 #: templates/campaign/campaign_entry.html:151
 msgid "Show Suggestions"
-msgstr "Gosi atụmatụ"
+msgstr "Gosi arọ"
 
 #: templates/campaign/campaign_entry.html:152
 msgid "Are you sure you want to reject this suggestion?"
@@ -664,7 +665,7 @@ msgstr "Ọnụọgụgụ ndị ntinye a'ka"
 
 #: templates/campaign/campaign_stats.html:114
 msgid "Country Stats"
-msgstr "Onu ogugu obodo"
+msgstr "Ọnụ ọgụgụ obodo"
 
 #: templates/campaign/campaigns.html:8
 msgid "On this page are the curated campaigns that are currently running as part of the ISA tool."
