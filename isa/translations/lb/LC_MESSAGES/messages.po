@@ -11,7 +11,7 @@
 msgid ""
 msgstr ""
 ""
-"PO-Revision-Date: 2026-10-15 12:06:06+0000\n"
+"PO-Revision-Date: 2026-11-30 12:06:24+0000\n"
 "X-POT-Import-Date: 2025-01-16 20:31:23+0000\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -854,7 +854,7 @@ msgstr "Bréng mech zeréck"
 
 #: templates/errors/500.html:7
 msgid "Something Went Wrong"
-msgstr "Et ass eppes schif gaangen"
+msgstr "Et ass eppes schifgaangen"
 
 #: templates/errors/500.html:9
 msgid "Isa might be undergoing maintenance"
