@@ -11,7 +11,7 @@
 msgid ""
 msgstr ""
 ""
-"PO-Revision-Date: 2026-11-30 12:06:24+0000\n"
+"PO-Revision-Date: 2026-12-03 12:05:57+0000\n"
 "X-POT-Import-Date: 2025-01-16 20:31:23+0000\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -314,7 +314,7 @@ msgstr ""
 
 #: templates/campaign/campaign.html:26 templates/campaign/campaigns.html:33
 msgid "Get Started"
-msgstr "Fir unzefänken"
+msgstr "Ufänken"
 
 #: templates/campaign/campaign.html:33
 msgid "Campaign progress so far"
